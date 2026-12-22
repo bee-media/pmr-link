@@ -1,4 +1,4 @@
-# PMR Линк 1.35.0
+# PMR Линк 1.36.1
 
 Шлюз радиостанции к серверу PMR Radio+ для Raspberry Pi, Orange Pi и другого компьютера с Linux:
 симплекс, дуплексный и разнесённый ретранслятор, веб-страница на плате.
@@ -29,7 +29,7 @@
 sudo apt install unzip curl alsa-utils
 curl -fLO https://raw.githubusercontent.com/bee-media/pmr-link/main/pmr-link.zip
 unzip pmr-link.zip
-sudo sh pmr-link-1.35.0/install.sh
+sudo sh pmr-link-1.36.1/install.sh
 ```
 
 Инструкция — `README.txt` в архиве (после установки `/usr/share/pmr-link/README.txt`) и вкладка «Справка» на веб-странице платы.
